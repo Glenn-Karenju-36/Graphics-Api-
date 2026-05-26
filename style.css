@@ -1,0 +1,27 @@
+/* overall css */
+body {
+margin: 0;
+background: #111;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+canvas {
+background: #222;
+border: 2px solid white;
+}
+
+.controls {
+margin-top: 15px;
+}
+
+button {
+padding: 10px 20px;
+font-size: 14px;
+cursor: pointer;
+border: none;
+border-radius: 5px;
+}
+
